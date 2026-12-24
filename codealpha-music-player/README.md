@@ -18,13 +18,9 @@ This is a simple music player project built using HTML, CSS, and JavaScript. It 
 
 ## How to Use
 
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/nurlancoder/music-player.git
-   ```
-2. Open the `index.html` file in a web browser.
-3. Click the play button to start playing music.
-4. Use the next and previous buttons to navigate between songs.
+1. Open `Music_player.html` in a web browser.
+2. Click the play button to start playing music.
+3. Use the next and previous buttons to navigate between songs.
 
 ## Future Improvements
 
